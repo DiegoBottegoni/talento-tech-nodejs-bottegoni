@@ -1,4 +1,4 @@
-# Proyecto CLI - API FakeStore
+# Proyecto para curso de NodeJs de Talento Tech - API FakeStore
 
 Aplicación de línea de comandos desarrollada en Node.js que permite interactuar con la API pública de FakeStore para consultar, crear y eliminar productos desde la terminal.
 
