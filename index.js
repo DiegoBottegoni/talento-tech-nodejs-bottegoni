@@ -14,7 +14,7 @@ switch (method?.toUpperCase()) {
     await handleDelete(resource);
     break;
   default:
-    console.log("⚠️ Unknown command. Try GET, POST or DELETE.");
+    console.log("Unknown command. Try GET, POST or DELETE.");
 }
 
 
